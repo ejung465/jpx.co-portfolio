@@ -306,15 +306,15 @@ export const projects: Project[] = [
     platforms: "iPhone",
     status: "Early release",
     statusNote:
-      "Version 1 is live on the App Store, and it's early days — new builds ship regularly as feedback from real training sessions comes in.",
+      "Version 3.0 is the current build: a rebuilt starter, timing that checks itself, and programs beyond the start. It's being prepared for release now, and arrives as an update to the version on the App Store today.",
     appStore: "https://apps.apple.com/us/app/blockwork-one/id6816577202",
     displayUrl: "blockworkone.com",
     external: "https://blockworkone.com",
     image: "/images/shots/blockwork-one.jpg",
     page: "/images/shots/blockwork-one-page.jpg",
-    imageAlt: "The Blockwork One website",
+    imageAlt: "The Blockwork One website: the name set across the lanes of a floodlit track",
     icon: "/images/blockwork-one-icon.png",
-    brand: "#ff5a2b",
+    brand: "#ff4b14",
     href: "/work/blockwork-one",
     metaDescription:
       "Blockwork One — an iPhone sprint-start coach that calls the start, films at 240 fps, and measures every rep with on-device pose estimation. Designed and built by JPX.",
@@ -329,11 +329,15 @@ export const projects: Project[] = [
     colophon: [
       {
         title: "Timing",
-        body: "The beep is scheduled on the audio engine at an exact host time. After the rep, the recorded microphone track is searched for the 2.4 kHz tone and that is the moment used — audio and video share one clock, so reaction and push times are measured against what the athlete actually heard.",
+        body: "The start signal is scheduled on the audio engine at an exact host time. After the rep, the recorded microphone track is searched for that sound and that is the moment used — audio and video share one clock, so reaction and push times are measured against what the athlete actually heard.",
       },
       {
         title: "Pose",
-        body: "Apple's Vision body-pose model runs across a window starting half a second before the beep. In a side view it often swaps left and right legs, so legs are re-labelled by motion continuity, and positions are smoothed with a Savitzky–Golay filter before any velocity is taken.",
+        body: "Apple's Vision body-pose model runs across a window around the signal. In a side view it often swaps left and right legs, so legs are re-labelled by motion continuity. In 3.0 every joint also has a top speed: a Kalman filter runs forward and back through the rep, and readings no body could have made are thrown out rather than averaged in.",
+      },
+      {
+        title: "Trilock",
+        body: "New in 3.0. First movement is read three separate ways — the skeleton, the change in light across the athlete's outline, and the torso's own texture tracked up close. At least two have to agree before a start is called false; when they can't, the app says it's too close to call.",
       },
       {
         title: "Coaching",
@@ -345,7 +349,7 @@ export const projects: Project[] = [
       },
       {
         title: "No backend",
-        body: "On purpose. Pose estimation, storage, and subscription checks all run on the phone, so video never leaves it and the product costs nothing to operate per user.",
+        body: "On purpose. Pose estimation and storage run on the phone, so video never leaves it unless the athlete shares it, and the product costs nothing to operate per user.",
       },
       {
         title: "Release",

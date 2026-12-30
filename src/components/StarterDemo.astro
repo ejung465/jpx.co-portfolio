@@ -20,7 +20,7 @@
     padding: 16px;
   }
   .starter__pad {
-    --flame: #ff5a2b;
+    --flame: #ff4b14;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -30,7 +30,7 @@
     min-height: 260px;
     border-radius: var(--r-lg);
     border: 1px solid var(--glass-line);
-    background: radial-gradient(80% 90% at 50% 0%, rgba(255, 90, 43, 0.08), transparent 70%), rgba(0, 0, 0, 0.3);
+    background: radial-gradient(80% 90% at 50% 0%, rgba(255, 75, 20, 0.08), transparent 70%), rgba(0, 0, 0, 0.3);
     color: var(--ink);
     cursor: pointer;
     user-select: none;
@@ -52,7 +52,7 @@
     color: var(--ink-faint);
   }
   .starter__pad.is-set {
-    border-color: rgba(255, 90, 43, 0.35);
+    border-color: rgba(255, 75, 20, 0.35);
   }
   .starter__pad.is-go {
     background: var(--flame);
@@ -167,7 +167,7 @@
       out.textContent =
         ms < 100
           ? "Under 0.100 s counts as a false start in competition. Lucky guess?"
-          : "Includes your screen and input lag — the app times from the recorded beep instead.";
+          : "Includes your screen and input lag — the app times from the signal in its own recording instead.";
     };
 
     pad.addEventListener("pointerdown", (e) => {
